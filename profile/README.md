@@ -18,8 +18,8 @@ Legal, finance and procurement teams use it to [review drafts](https://blueclaus
 
 ## Connect a Blueclause workspace
 
-[Install the Blueclause plugin](https://github.com/blueclause/plugins) to use the same skill with your saved contracts. Choose the workspaces and permissions your assistant needs at sign-in.
+[Add Blueclause to Claude](https://claude.ai/customize/plugins/id/024b01a4-724e-4b73-bf86-4df1e7ed7a60%40anthropic-plugin-directory?via=directory) or [install the plugin for another assistant](https://github.com/blueclause/plugins). At sign-in, choose which workspaces your assistant can access and what it can do.
 
 > Which agreements need notice next month? Show the clause and who owns the reminder.
 
-Already using an MCP client? [Connect directly](https://blueclause.com/docs/connect-agent).
+Already using an MCP client? Find Blueclause in the [official MCP Registry](https://registry.modelcontextprotocol.io/?q=blueclause) or [connect directly](https://blueclause.com/docs/connect-agent).
